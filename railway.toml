@@ -1,0 +1,12 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "deployment/Dockerfile.railway"
+
+[deploy]
+startCommand = "docker-php-entrypoint apache2-foreground"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
+healthcheckPath = "/health.php"
+healthcheckTimeout = 300
+healthcheckInterval = 10
+

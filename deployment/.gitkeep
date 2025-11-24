@@ -1,0 +1,21 @@
+# Railway Deployment Files
+
+This directory contains files specifically for deploying EC-CUBE to Railway.
+
+## Files
+
+- **`Dockerfile.railway`** - Production-optimized Dockerfile for Railway
+- **`docker-php-entrypoint-railway`** - Custom entrypoint script for Railway environment
+- **`railway.toml`** - Railway configuration file
+- **`README.md`** - Complete deployment guide
+
+## Quick Deploy
+
+1. Push to GitHub
+2. Connect to Railway
+3. Add PostgreSQL database
+4. Set environment variables
+5. Deploy!
+
+See `README.md` for detailed instructions.
+
